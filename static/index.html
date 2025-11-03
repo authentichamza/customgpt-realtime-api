@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CustomGPT Realtime Voice</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="header">
+        <h1>CustomGPT Realtime Voice</h1>
+        <p class="tagline">
+          Talk to your knowledge base using OpenAI Realtime. The glowing orb reacts to your
+          voice while the assistant speaks back in realtime.
+        </p>
+      </header>
+
+      <section class="stage">
+        <div id="audio-orb" class="audio-orb idle">
+          <div class="pulse"></div>
+          <div class="pulse delay"></div>
+        </div>
+        <div id="status-text" class="status-text">Tap start to begin</div>
+      </section>
+
+      <section class="controls">
+        <button id="start-button" class="primary">Start Session</button>
+        <button id="mute-button" class="secondary" disabled>Mute</button>
+        <button id="stop-button" class="danger" disabled>End Session</button>
+      </section>
+
+      <section class="chat">
+        <h2>Conversation</h2>
+        <div id="transcript" class="transcript"></div>
+      </section>
+
+      <form id="text-form" class="text-form">
+        <input
+          id="text-input"
+          type="text"
+          autocomplete="off"
+          placeholder="Type a message to send as text"
+        />
+        <button type="submit" id="text-send" disabled>Send</button>
+      </form>
+    </main>
+
+    <script type="module" src="/static/app.js"></script>
+  </body>
+</html>
